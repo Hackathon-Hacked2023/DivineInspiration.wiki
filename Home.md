@@ -1,6 +1,6 @@
 ## **ToneTeller by team DivineInspiration**
 
-| Member     | Git user     |
+| Member     | Git username    |
 | ----------- | ----------- |
 | Aniket Mishra| 1Aniket23      |
 | Julia Dantas      | Julia-Dantas     |
