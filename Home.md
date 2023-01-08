@@ -2,7 +2,7 @@
 
 | Member     | Git username    |
 | ----------- | ----------- |
-| Aniket Mishra| 1Aniket23      |
+| Aniket Mishra| iAniket23      |
 | Julia Dantas      | Julia-Dantas     |
 | Yui Han      | antarc0y   |
 | Trinity Thai      | trinitythai  |
